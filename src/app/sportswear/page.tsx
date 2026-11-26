@@ -5,7 +5,7 @@ import { createBreadcrumbJsonLd } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Sportswear Manufacturer in China",
   description:
-    "Sportswear manufacturing in China for European brands: activewear, compression, seamless knits, moisture-wicking programs — MOQ 100–300, DDP to the EU.",
+    "Sportswear manufacturing in China for European brands: activewear, compression, seamless knits, moisture-wicking programs — MOQ 300–500, DDP to the EU.",
   alternates: { canonical: "/sportswear" },
 };
 
@@ -43,7 +43,7 @@ export default function Sportswear() {
           Performance apparel is decided at the fabric level and proven at the seam level. We
           develop and manufacture activewear, compression and seamless programs for European brands
           — performance synthetics sourced in the Yangtze River Delta, fit engineering, testing and
-          AQL 2.5 final inspection, with MOQ from 100 pieces and DDP delivery to the EU.
+          AQL 2.5 final inspection, with MOQ from 300 pieces and DDP delivery to the EU.
         </p>
       </div>
 

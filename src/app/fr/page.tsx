@@ -5,7 +5,7 @@ import { alternatesFor, site } from "@/lib/site";
 export const metadata: Metadata = {
   title: { absolute: "Fabricant de Vêtements en Chine pour Marques Européennes" },
   description:
-    "Fabrication de vêtements en Chine pour marques européennes : développement, sourcing, échantillonnage, production, contrôle qualité. MOQ dès 100 pièces, DDP UE.",
+    "Fabrication de vêtements en Chine pour marques européennes : développement, sourcing, échantillonnage, production, contrôle qualité. MOQ dès 300 pièces, DDP UE.",
   alternates: {
     canonical: "/fr",
     languages: {

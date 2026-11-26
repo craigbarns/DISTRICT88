@@ -5,7 +5,7 @@ import { site, createBreadcrumbJsonLd } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact — Lancez Votre Production en Chine",
   description:
-    "Lancez votre production en Chine : envoyez votre tech pack et vos quantités. Contact européen, MOQ dès 100 pièces, livraison DDP vers l'UE.",
+    "Lancez votre production en Chine : envoyez votre tech pack et vos quantités. Contact européen, MOQ dès 300 pièces, livraison DDP vers l'UE.",
   alternates: {
     canonical: "/fr/contact",
     languages: {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: "Contact | DISTRICT 88",
-    description: "Envoyez votre tech pack et vos quantités — contact européen, MOQ dès 100 pièces, DDP vers l'UE.",
+    description: "Envoyez votre tech pack et vos quantités — contact européen, MOQ dès 300 pièces, DDP vers l'UE.",
     images: ["/images/og-image.jpg"],
   },
 };

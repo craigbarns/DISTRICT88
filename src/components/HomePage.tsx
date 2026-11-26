@@ -227,7 +227,7 @@ export default function HomePage() {
           {/* Key Metrics Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
             <div className="p-8 border border-border bg-gray-50/50 hover:border-foreground transition-colors">
-              <div className="text-3xl font-bold text-foreground mb-2">100–300 pcs</div>
+              <div className="text-3xl font-bold text-foreground mb-2">300–500 pcs</div>
               <div className="text-xs uppercase tracking-widest text-gray-500 font-semibold mb-3">Flexible MOQ</div>
               <p className="text-sm text-gray-600 leading-relaxed font-light">
                 Accessible minimums per style/colorway for capsule drops, startup collections, and managed inventory risk.

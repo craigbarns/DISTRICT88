@@ -5,12 +5,12 @@ import { site, createBreadcrumbJsonLd, alternatesFor } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Contact — Start Your Production in China",
   description:
-    "Start your garment production in China: send your tech pack and quantities. European contact, fast answers, MOQ from 100 pieces, DDP delivery to the EU.",
+    "Start your garment production in China: send your tech pack and quantities. European contact, fast answers, MOQ from 300 pieces, DDP delivery to the EU.",
   alternates: alternatesFor('/contact'),
   openGraph: {
     title: `Contact | ${site.shortName}`,
     description:
-      "Send your tech pack and quantities — European contact, MOQ from 100 pieces, DDP delivery to the EU.",
+      "Send your tech pack and quantities — European contact, MOQ from 300 pieces, DDP delivery to the EU.",
     images: ["/images/og-image.jpg"],
   },
 };

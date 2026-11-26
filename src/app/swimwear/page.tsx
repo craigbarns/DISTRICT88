@@ -5,7 +5,7 @@ import { createBreadcrumbJsonLd } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Swimwear Manufacturer in China",
   description:
-    "Swimwear manufacturing in China for European brands: chlorine-resistant stretch fabrics, UV-protective rashguards, regenerated nylon bikinis — MOQ 100–300, DDP to the EU.",
+    "Swimwear manufacturing in China for European brands: chlorine-resistant stretch fabrics, UV-protective rashguards, regenerated nylon bikinis — MOQ 300–500, DDP to the EU.",
   alternates: { canonical: "/swimwear" },
 };
 
@@ -43,7 +43,7 @@ export default function Swimwear() {
           Swimwear fails in public: stretch that dies after five swims, lining that turns opaque
           problems visible, seams that chafe. We develop and manufacture swim programs for European
           brands — chlorine-resistant and UV-protective fabrics, regenerated nylon chains, fit
-          development and final QC — with MOQ from 100 pieces and DDP delivery to the EU.
+          development and final QC — with MOQ from 300 pieces and DDP delivery to the EU.
         </p>
       </div>
 

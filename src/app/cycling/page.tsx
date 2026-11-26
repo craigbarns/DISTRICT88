@@ -5,7 +5,7 @@ import { createBreadcrumbJsonLd } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Cycling Apparel Manufacturer in China",
   description:
-    "Cycling apparel manufacturing in China for European brands: race-fit jerseys, bib shorts with technical chamois, sublimation printing — MOQ 100–300, DDP to the EU.",
+    "Cycling apparel manufacturing in China for European brands: race-fit jerseys, bib shorts with technical chamois, sublimation printing — MOQ 300–500, DDP to the EU.",
   alternates: { canonical: "/cycling" },
 };
 
@@ -60,7 +60,7 @@ export default function Cycling() {
         <div className="p-8 border border-border bg-gray-50/50">
           <div className="text-xs uppercase tracking-widest text-gray-500 font-semibold mb-3">MOQ</div>
           <p className="text-sm text-gray-600 leading-relaxed font-light">
-            100–300 pieces per style/colorway — viable for capsule cycling programs and colorway extensions.
+            300–500 pieces per style/colorway — viable for capsule cycling programs and colorway extensions.
           </p>
         </div>
         <div className="p-8 border border-border bg-gray-50/50">

@@ -9,7 +9,7 @@ export const faqsFr: FaqItem[] = [
   {
     question: "Quels sont vos minimums de commande (MOQ) ?",
     answer:
-      "Notre MOQ standard est généralement de 100 à 300 pièces par modèle/coloris, selon la complexité du design et la personnalisation des matières. Pour des textiles techniques filés sur mesure, les minimums peuvent s'ajuster aux lots de teinture des filatures. Nous accompagnons aussi les capsules d'essai et les commandes d'échantillons itératives pour les marques émergentes.",
+      "Notre MOQ standard est généralement de 300 à 500 pièces par modèle/coloris, selon la complexité du design et la personnalisation des matières. Pour des textiles techniques filés sur mesure, les minimums peuvent s'ajuster aux lots de teinture des filatures. Nous accompagnons aussi les capsules d'essai et les commandes d'échantillons itératives pour les marques émergentes.",
   },
   {
     question: "Quels sont les délais d'échantillonnage et de production ?",

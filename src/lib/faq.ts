@@ -12,7 +12,7 @@ export const faqs: FaqItem[] = [
   {
     question: "What are your Minimum Order Quantities (MOQ)?",
     answer:
-      "Our standard MOQ is typically 100 to 300 pieces per style/colorway, depending on design complexity and fabric customization requirements. For custom-milled or proprietary technical textiles, minimums may adjust to fabric mill dye lots. We also support trial capsule runs and iterative sample orders for emerging brands.",
+      "Our standard MOQ is typically 300 to 500 pieces per style/colorway, depending on design complexity and fabric customization requirements. For custom-milled or proprietary technical textiles, minimums may adjust to fabric mill dye lots. We also support trial capsule runs and iterative sample orders for emerging brands.",
   },
   {
     question: "What are the typical timelines for sampling and bulk production?",

@@ -181,7 +181,7 @@ export const insightsA: Insight[] = [
         h2: "A comparable framework (whatever the country)",
         paras: [
           "Build a one-line table per style: fabric spec + weight, trim list, construction notes, Incoterm, QC standard, packaging set, quantities per colorway, and destination compliance requirements. Any supplier — in China, Portugal or Turkey — quotes against the same line, and differences become explainable instead of mysterious.",
-          "This is exactly how we quote at DISTRICT 88: same brief, same scope, 100–300 pieces per style/colorway as the accessible entry point, bulk production 30–45 days after PPS sign-off.",
+          "This is exactly how we quote at DISTRICT 88: same brief, same scope, 300–500 pieces per style/colorway as the accessible entry point, bulk production 30–45 days after PPS sign-off.",
         ],
       },
     ],

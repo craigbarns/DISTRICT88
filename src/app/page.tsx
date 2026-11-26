@@ -5,7 +5,7 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Garment Manufacturer in China for European Brands",
   description:
-    "Garment manufacturing in China for European brands: development, sourcing, sampling, bulk production and QC. MOQ from 100 pieces, DDP delivery to the EU.",
+    "Garment manufacturing in China for European brands: development, sourcing, sampling, bulk production and QC. MOQ from 300 pieces, DDP delivery to the EU.",
   alternates: {
     canonical: "/",
     languages: {

@@ -23,7 +23,7 @@ export const insightsB: Insight[] = [
       {
         h2: "Typical numbers in the China market",
         paras: [
-          "For developed programs, MOQs of 100–300 pieces per style/colorway are realistic — our own standard range at DISTRICT 88. Below that, only styles sharing fabrics across colorways, or ODM bases with existing stock, remain viable. Custom-milled technical textiles can raise minimums to the mill's dye lot.",
+          "For developed programs, MOQs of 300–500 pieces per style/colorway are realistic — our own standard range at DISTRICT 88. Below that, only styles sharing fabrics across colorways, or ODM bases with existing stock, remain viable. Custom-milled technical textiles can raise minimums to the mill's dye lot.",
           "Emerging brands should also budget sampling and size-set iterations before bulk: a capsule that skips size sets usually pays for it in returns.",
         ],
       },
@@ -56,7 +56,7 @@ export const insightsB: Insight[] = [
       },
       {
         q: "What MOQ should a new brand target?",
-        a: "100–300 pieces per style/colorway is the practical sweet spot for a developed program — enough for a real size curve and a meaningful launch, small enough to test the market without heavy inventory risk.",
+        a: "300–500 pieces per style/colorway is the practical sweet spot for a developed program — enough for a real size curve and a meaningful launch, small enough to test the market without heavy inventory risk.",
       },
     ],
     cta: "Tell us your style plan and budget — we will tell you where the MOQ walls are and how to route around them.",
